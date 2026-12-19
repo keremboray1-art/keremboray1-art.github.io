@@ -1,2 +1,1 @@
-# AdMob hesabi acildiginda asagidaki satiri kendi pub-ID'nizle guncelleyip basindaki # isaretini kaldirin:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-7385399270537220, DIRECT, f08c47fec0942fa0
